@@ -57,7 +57,7 @@ now you can change owner of the web root directory. change `www-data` to user
 Let's install Mariadb and then check to see if it is active 
 
 >sudo apt-get install mariadb-server mariadb-client
-systemctl status mysql
+>systemctl status mysql
 
 
 
