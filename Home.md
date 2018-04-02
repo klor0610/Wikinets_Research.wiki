@@ -90,7 +90,7 @@ Enable and restart Apache
 ***
 
 # MediaWiki 
-## Installing Mediawiki 
+## Step 5: Installing Mediawiki 
 
 install mediawiki from github from  
 
@@ -134,7 +134,7 @@ Change web server user as the owner of this directory. `www-data` on both sides 
 
 ***
 
-# Creating a Database
+# Step 6: Creating a Database
 
 log into Mariadb 
 
@@ -156,7 +156,7 @@ flush and exit
 
 *** 
 
-# Install Mediawiki on Wed 
+# Step 7: Install Mediawiki on Wed 
 
 In the browser tab, enter in the following which should bring you to the page below 
 
@@ -164,9 +164,45 @@ In the browser tab, enter in the following which should bring you to the page be
 
 ![](https://www.linuxbabe.com/wp-content/uploads/2017/05/how-to-install-mediawiki.png)   
 
-Change settings to match your preferences, when you get to the page below, please enter in the information you gave for steps 
+Change settings to match your preferences, when you get to the page below, please enter in the information you gave for steps 6
 
-![](https://www.linuxbabe.com/wp-content/uploads/2017/05/ubuntu-mediawiki.png)
+![](https://www.linuxbabe.com/wp-content/uploads/2017/05/ubuntu-mediawiki.png)  
+
+Continue with Default settings until you reach the Options page. Choose the type of wiki you would like to set up. Once you have chosen, hit continue on to install Mediawiki. It should bring you to a page that will automatically download the *`LocalSettings.php`*. Make sure to save this into your Download folder. Then click the link on the page to enter your wiki. 
+
+![](https://www.pickaweb.co.uk/kb/wp-content/uploads/2015/09/media-wiki-09.jpg) 
+
+>cd /home/*user*/Downloads/ 
+
+run ls to check the file is in Downloads 
+
+>ls
+
+next you will want to move the file to `/var/lib/mediawiki` and check that the file has been moved 
+
+>sudo mv LocalSettings.php /var/lib/mediawiki 
+
+>cd /var/lib/mediawiki
+
+>ls 
+
+We can now download skins 
+
+>cd /var/lib/mediawiki/skins/
+
+>sudo git clone https://gerrit.wikimedia.org/r/mediawiki/skins/Vector 
+
+You will now have to edit the `LocalSettings.php` folder to enable skins 
+
+>sudo nano /var/lib/mediawiki/LocalSettings.php
+
+copy this to the end of the 'LocalSettings.php` file 
+
+>wfLoadSkin( 'Vector' );
+
+Save and close the file then refresh your wikipage. You should be able to log inn now. 
+
+
 
 
 
