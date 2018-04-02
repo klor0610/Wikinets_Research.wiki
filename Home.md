@@ -26,6 +26,42 @@ Here is what I gathered from both resources above to install mediawiki.
 
 >sudo apt-get dist-upgrade
 
+# Apache
+## Step 2: Install Apache 
+
+>sudo apt-get install apache2 apache2-utils 
+
+now you will want to make sure apache2 is active and running 
+
+>systemctl status apache2
+
+if it is not running, enter this command 
+
+>sudo systemctl start apache2
+
+then run this command to make sure Apache2 runs automatically after reboot
+
+>sudo systemctl enable apache2 
+
+Let's test if its working. Enter _localhost_ into the web address bar. It should show as the image below.
+
+![](https://patrikkopra.files.wordpress.com/2014/09/apache2-localhost.png)
+
+now you can change owner of the web root directory. change `www-data` to user
+
+>sudo chown www-data /var/www/html/ -R
+
+# Mariadb 
+## Step 3: Install Mariadb
+
+Let's install Mariadb and then check to see if it is active 
+
+>sudo apt-get install mariadb-server mariadb-client
+systemctl status mysql
+
+
+
+
 
 
 
