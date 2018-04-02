@@ -73,7 +73,9 @@ We can now set security for mariadb, read the prompts and carefully select passw
 # PHP 
 ## Step 4: Install PHP
 
->sudo apt-get install php7.0-fpm php7.0-mysql php7.0-common php7.0-gd php7.0-json php7.0-cli php7.0-curl libapache2-mod-php7.0 php-xml 
+>sudo apt-get install php7.0-fpm php7.0-mysql php7.0-common php7.0-gd php7.0-json php7.0-cli php7.0-curl libapache2-mod-php7.0 php-xml  
+
+>sudo apt install php-mbstring php-json php-mysql php-curl php-intl php-gd texlive
 
 >sudo apt-get install curl php5-cli git
 
@@ -132,7 +134,7 @@ Change web server user as the owner of this directory. `www-data` on both sides 
 
 ***
 
-#Creating a Database
+# Creating a Database
 
 log into Mariadb 
 
@@ -151,6 +153,24 @@ flush and exit
 >flush privileges;
 
 >exit; 
+
+*** 
+
+# Install Mediawiki on Wed 
+
+In the browser tab, enter in the following which should bring you to the page below 
+
+>http://localhost/mediawiki 
+
+![](https://www.linuxbabe.com/wp-content/uploads/2017/05/how-to-install-mediawiki.png)   
+
+Change settings to match your preferences, when you get to the page below, please enter in the information you gave for steps 
+
+![](https://www.linuxbabe.com/wp-content/uploads/2017/05/ubuntu-mediawiki.png)
+
+
+
+
 
 
 
